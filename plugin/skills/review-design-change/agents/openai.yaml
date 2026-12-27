@@ -1,0 +1,3 @@
+interface:
+  display_name: "Design System Studio"
+  short_description: "공통 색상 변경을 따라가며 검토할 UI와 명암비를 찾습니다"

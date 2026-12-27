@@ -1,0 +1,1 @@
+{"meta":{"variables":{"v1":{"name":"color/brand","resolvedType":"COLOR","valuesByMode":{"light":{"r":0.403922,"g":0.254902,"b":0.796078,"a":1}}},"v2":{"name":"color/surface","resolvedType":"COLOR","valuesByMode":{"light":{"r":1,"g":1,"b":1,"a":1}}},"v3":{"name":"color/link","resolvedType":"COLOR","valuesByMode":{"light":{"type":"VARIABLE_ALIAS","id":"v1"}}}}}}

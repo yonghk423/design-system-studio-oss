@@ -1,0 +1,7 @@
+**/.env*
+.reports/
+dist/
+node_modules/
+.git/
+tests/
+*.log

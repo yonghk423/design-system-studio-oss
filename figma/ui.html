@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><style>body{font:14px/1.55 system-ui;margin:24px;color:#182332}button{padding:10px 15px;border:0;border-radius:9px;background:#523dd1;color:white}button+button{background:#eee;color:#111}</style>
+<b>Design System Studio</b><p>Export local color variables and modes for comparison. No network requests. Import the JSON in the Figma tab.</p>
+<button id="save">Export variables</button> <button id="cancel">Close</button>
+<script>function send(action){parent.postMessage({pluginMessage:action},'*')}
+document.querySelector('#save').onclick=()=>send('export')
+document.querySelector('#cancel').onclick=()=>send('close')
+onmessage=e=>{if(!e.data.pluginMessage)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(e.data.pluginMessage)],{type:'application/json'}));a.download='figma-colors.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+</script>

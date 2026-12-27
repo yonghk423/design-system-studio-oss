@@ -1,0 +1,35 @@
+{
+  "name": "design-system-review",
+  "version": "0.2.3",
+  "description": "Trace CSS tokens, review contrast and locate React component reuse opportunities using supplied source files.",
+  "author": {
+    "name": "Studio Workspace"
+  },
+  "skills": "./skills/",
+  "keywords": [
+    "design-system",
+    "css",
+    "design-tokens",
+    "contrast"
+  ],
+  "interface": {
+    "displayName": "Design System Studio",
+    "developerName": "Studio Workspace",
+    "shortDescription": "Inspect React UI and colors",
+    "longDescription": "Check color changes, find React components and compare design variables using your own examples. See which aliases change, identify text contrast risks and prepare a focused QA checklist. Results are static estimates.",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Trace a proposed brand color change in the sample checkout.",
+      "Find reusable React components in these source files.",
+      "Compare these exported color variables with my CSS."
+    ],
+    "websiteURL": "https://design-system-review.vercel.app",
+    "privacyPolicyURL": "https://design-system-review.vercel.app/privacy.html",
+    "supportURL": "https://design-system-review.vercel.app/support.html",
+    "termsOfServiceURL": "https://design-system-review.vercel.app/terms.html",
+    "logo": "./assets/mark.png",
+    "composerIcon": "./assets/mark.png"
+  },
+  "homepage": "https://design-system-review.vercel.app"
+}

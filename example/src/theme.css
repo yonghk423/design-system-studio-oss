@@ -1,0 +1,11 @@
+:root {
+  --color-brand: #5641CB;
+  --color-action: var(--color-brand);
+  --color-link: var(--color-brand);
+  --color-surface: #FFFFFF;
+  --color-muted: #666B80;
+  --color-ink: #18192D;
+  --color-stroke: #E1E4EF;
+  --color-accent: #CB5F35;
+  --color-success: #14815B;
+}

@@ -1,0 +1,24 @@
+:root {
+  --brand: #1849A9;
+  --action: var(--brand);
+  --link: var(--brand);
+  --paper: #FFFFFF;
+  --ink: #13213B;
+}
+.pay-button {
+  color: var(--paper);
+  background-color: var(--action);
+}
+.coupon-link {
+  color: var(--link);
+  background-color: var(--paper);
+}
+.order-summary {
+  color: var(--ink);
+  background-color: var(--paper);
+  border-color: var(--brand);
+}
+.cancel-button {
+  color: var(--ink);
+  background-color: var(--paper);
+}
