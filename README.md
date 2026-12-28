@@ -2,7 +2,7 @@
 
 ## Team setup
 
-**[회사별 설치 파일 만들기 · Download Studio-Setup.html](https://github.com/yonghk423/design-system-studio-oss/releases/download/v0.3.0/Studio-Setup.html)** · [Release notes](https://github.com/yonghk423/design-system-studio-oss/releases/tag/v0.3.0)
+**[회사별 설치 파일 만들기 · Download Studio-Setup.html](https://github.com/yonghk423/design-system-studio-oss/releases/download/v0.3.1/Studio-Setup.html)** · [Release notes](https://github.com/yonghk423/design-system-studio-oss/releases/tag/v0.3.1)
 
 Storybook에서 컴포넌트 상태를 찾고 Chromatic에서 같은 프로젝트와 빌드에 달린 리뷰를 확인합니다. 회사의 Storybook MCP와 Chromatic을 직접 사용합니다. Studio 서버나 회사 소스 코드 업로드가 필요 없습니다. 조회한 정보는 사용하는 AI 클라이언트에 전달됩니다.
 
@@ -10,6 +10,8 @@ Storybook에서 컴포넌트 상태를 찾고 Chromatic에서 같은 프로젝�
 2. **내려받은 HTML을 브라우저로 엽니다.** Storybook 기본 주소 또는 HTTPS `/mcp` 주소를 입력합니다. 서버 접속 없이 이 기기에서 ZIP을 만듭니다. 인증 정보와 토큰은 입력하지 마세요.
 3. **한 가지 방법으로 배포합니다.** ZIP을 직접 가져올 수 있는 클라이언트에는 **플러그인 ZIP**을 공유하세요. 팀 전체에는 **사내 마켓플레이스 ZIP**을 풀고 `.agents`, `.github`, `plugins` 폴더와 README를 비공개 GitHub 저장소에 올리세요. ZIP에는 팀의 주소가 들어 있으므로 공개하지 마세요. [팀원용 설치 안내](cli/marketplace/TEAM.md)
 4. **각자 로그인합니다.** 본인의 Chromatic 계정으로 읽기 권한만 승인하세요. 비공개 Storybook은 별도 인증이 필요할 수 있습니다. 새 세션에서 “Button의 Storybook 상태 목록과 링크를 보여줘”라고 요청한 뒤, 프로젝트와 빌드를 지정해 “이 버튼의 미해결 댓글을 정리해줘”라고 요청하세요.
+
+**큰 Storybook에서 조회가 느릴 때** “컴포넌트 목록만 먼저 확인하고 Button 문서에서 필요한 상태만 찾아줘”라고 요청하세요. 전체 상태 요청이 시간 초과되면 플러그인은 컴포넌트별로 조회하도록 안내합니다. 접근 권한 오류가 나면 해당 서비스에 로그인하세요.
 
 [ChatGPT 워크스페이스에서 GitHub 가져오기](https://learn.chatgpt.com/docs/enterprise/plugin-management)를 지원하면 관리자가 **Admin → Plugins → Add → Import marketplace**에서 사내 저장소 URL을 입력하고 Path를 비운 뒤 팀에 게시할 수 있습니다. MCP가 포함된 플러그인은 데스크톱 전용으로 표시될 수 있습니다.
 
