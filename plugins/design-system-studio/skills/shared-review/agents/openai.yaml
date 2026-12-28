@@ -1,0 +1,3 @@
+interface:
+  display_name: "Shared UI Review"
+  short_description: "Match UI review comments to the right story and build"

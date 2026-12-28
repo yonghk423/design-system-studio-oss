@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "design-system-studio",
+  "version": "0.3.0",
+  "description": "Find Storybook states and match them to build-specific review comments in Chromatic.",
+  "author": {
+    "name": "Studio Workspace"
+  },
+  "homepage": "https://github.com/yonghk423/design-system-studio-oss",
+  "license": "MIT",
+  "keywords": [
+    "storybook",
+    "chromatic",
+    "design-system",
+    "review"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Design System Studio",
+        "developerName": "Studio Workspace",
+        "shortDescription": "Review Storybook states and comments",
+        "longDescription": "Find Storybook states and match them to build-specific review comments in Chromatic. Connect your team's Storybook MCP and sign in with your own Chromatic account. Includes a fictional checkout example for offline review.",
+        "category": "Developer Tools",
+        "websiteURL": "https://github.com/yonghk423/design-system-studio-oss",
+        "supportURL": "https://github.com/yonghk423/design-system-studio-oss/issues",
+        "logo": "./assets/mark.png",
+        "composerIcon": "./assets/mark.png",
+        "defaultPrompt": [
+          "Show the states of our Button and link to the matching Storybook stories.",
+          "Summarize unresolved Chromatic comments for a specific story and build.",
+          "Try the sample checkout review offline."
+        ]
+      }
+    }
+  }
+}

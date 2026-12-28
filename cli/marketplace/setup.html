@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Design System Studio · Team setup</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f7f4ee; color: #242726; font: 16px/1.62 -apple-system, BlinkMacSystemFont, sans-serif; word-break: keep-all }
+    main { max-width: 670px; margin: auto; padding: clamp(22px,6vh,66px) 20px 26px }
+    header { display: flex; gap: 13px; align-items: center; font-weight: 680; letter-spacing: -.035em; font-size: 19px }
+    img { width: 48px; border-radius: 12px }
+    header span { margin-left: auto; font-size: 12px; color: #3c675b; font-weight: 600 }
+    h1 { font-size: clamp(27px,5vw,36px); line-height: 1.25; margin: 32px 0 12px; letter-spacing: -.055em }
+    p { margin: 0; color: #565e5a }
+    form { margin: 26px 0 14px; padding: clamp(18px,4vw,30px); background: #fff; border-radius: 20px; border: 1px solid #e5dfd6; box-shadow: 0 6px 20px #37270c06 }
+    label { display: block; font-weight: 650 }
+    input { width: 100%; margin-top: 8px; padding: 14px; border: 1px solid #aaa99f; border-radius: 9px; font: inherit; font-size: 16px }
+    :focus-visible { outline-offset: 2px; outline: 3px solid #ca623b }
+    dl { margin: 22px 0; font-size: 14px; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px }
+    dt { font-weight: 600 }
+    dd { margin: 0; color: #306354; word-break: break-all }
+    .error { color: #ab3313 }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px }
+    button { flex: 1 1 180px; padding: 14px 10px; border-radius: 10px; font: inherit; font-weight: 620; cursor: pointer; border: 1px solid #244d44; color: white; background: #244d44 }
+    button + button { background: #fff; color: #244d44 }
+    button:hover:enabled { box-shadow: 0 3px 8px #18382d30 }
+    button:disabled { cursor: default; opacity: .53 }
+    #status:not(:empty) { margin-top: 15px; font-weight: 550; color: #254b40 }
+    footer, details { font-size: 14px; color: #565e5a }
+    summary { cursor: pointer; color: #244d44; font-weight: 650; padding: 10px 0 }
+    details p + p { margin-top: 8px }
+    footer { padding-top: 12px }
+    @media (max-width: 490px) { header span { display: none } dl { grid-template-columns: 1fr; gap: 3px } dd + dt { margin-top: 6px } }
+  </style>
+</head>
+<body>
+  <main>
+    <header><img alt="" src="data:image/png;base64,__ICON__">Design System Studio<span>● &nbsp;오프라인 설정</span></header>
+    <h1>우리 팀의 Storybook 연결하기</h1>
+    <p>팀에서 사용하는 Storybook 주소를 입력하면 Chromatic과 함께 쓸 수 있는 설치 파일을 만듭니다. 각 팀원은 설치 후 본인 계정으로 로그인하세요.</p>
+    <form autocomplete="off">
+      <label for="url">Storybook URL</label>
+      <input required id="url" type="url" placeholder="https://storybook.example.com/mcp" spellcheck="false" aria-describedby="help">
+      <dl>
+        <dt>Storybook</dt><dd><output for="url" aria-live="polite"></output></dd>
+        <dt>Chromatic</dt><dd>https://mcp.chromatic.com/mcp</dd>
+      </dl>
+      <div class="actions">
+        <button value="plugin" disabled>플러그인 ZIP 받기</button>
+        <button value="marketplace" disabled>사내 마켓플레이스 ZIP 받기</button>
+      </div>
+      <p id="status" role="status"></p>
+    </form>
+    <details open>
+      <summary>어떤 파일을 받으면 되나요?</summary>
+      <p><strong>플러그인</strong>은 ZIP 가져오기를 지원하는 앱에서 직접 설치할 때 사용합니다. MCP 연결은 데스크톱에서만 지원될 수 있습니다.</p>
+      <p><strong>사내 마켓플레이스</strong>는 관리자가 비공개 GitHub 저장소에 올려 여러 팀원에게 배포할 때 사용합니다. Codex와 Copilot 설치 안내가 포함됩니다.</p>
+    </details>
+    <details lang="en"><summary>Setup in English</summary>
+      <p>Paste your trusted Storybook origin or HTTPS MCP URL. The first button saves a plugin ZIP. The second saves a private marketplace ZIP with both catalogs and a README. Each user signs in separately. This page works offline and cannot check access. Keep the files private.</p>
+    </details>
+    <footer id="help">주소는 이 기기에서만 처리합니다. 이 도구는 연결 여부를 검사하지 않습니다. 토큰을 입력하지 마세요. 생성한 ZIP은 팀 안에서만 공유하세요.</footer>
+  </main>
+  <script type="application/octet-stream" id="package">__ARCHIVE__</script>
+  <script>__SCRIPT__</script>
+  <!-- __FFLATE_LICENSE__ -->
+</body>
+</html>

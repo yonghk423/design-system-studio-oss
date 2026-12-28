@@ -1,0 +1,21 @@
+{
+  "name": "studio-workspace",
+  "owner": {
+    "name": "Studio Workspace"
+  },
+  "metadata": {
+    "description": "Storybook and Chromatic design reviews for teams",
+    "version": "0.3.0"
+  },
+  "plugins": [
+    {
+      "name": "design-system-studio",
+      "description": "Find Storybook states and match them to build-specific review comments in Chromatic.",
+      "version": "0.3.0",
+      "author": {
+        "name": "Studio Workspace"
+      },
+      "source": "./plugins/design-system-studio"
+    }
+  ]
+}

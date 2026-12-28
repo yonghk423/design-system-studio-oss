@@ -18,6 +18,7 @@
     "scan": "node cli/index.js scan",
     "mcp": "node cli/mcp.js",
     "pretest": "node cli/package.js",
+    "build:marketplace": "node cli/marketplace/build.js",
     "bundle:ci": "esbuild cli/ci.js --platform=node --bundle --target=node22 --minify --outfile=.github/design-review.cjs"
   },
   "dependencies": {
